@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte da Torrefação - La Belle Coffee</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color:   #F5F1E8;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: Georgia, serif;
+            color:  #6B4E4E;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo:hover {
+            opacity: 0.8;
+        }
+
+        /* Main Content */
+        main {
+            padding: 3rem 0;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #8b6f47;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        .back-link::before {
+            content: "←";
+            font-size: 1.2rem;
+        }
+
+        .article-header {
+            margin-bottom: 2rem;
+        }
+
+        .article-date {
+            font-size: 0.85rem;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-title {
+            font-size: 3rem;
+            font-family: Georgia, serif;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            background-color: #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 3rem;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .article-content {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+        }
+
+        .article-content h2 {
+            font-size: 2rem;
+            font-family: Georgia, serif;
+            color: #333;
+            margin: 2rem 0 1rem 0;
+            font-weight: bold;
+        }
+
+        .article-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-family: Georgia, serif;
+            color: #333;
+            margin: 1.5rem 0 0.75rem 0;
+            font-weight: bold;
+        }
+
+        .article-content p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .article-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .article-content strong {
+            color: #333;
+        }
+
+        .navigation {
+            border-top: 1px solid #e0e0e0;
+            padding-top: 2rem;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #fff;
+            color: #333;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .back-button:hover {
+            background-color: #f5f5f5;
+            border-color: #999;
+        }
+
+        /* Footer */
+        footer {
+            background-color:#6B4E4E;
+            border-top: 1px solid #e0e0e0;
+            padding: 2rem 0;
+            margin-top: 4rem;
+            text-align: center;
+            color: white;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .article-title {
+                font-size: 2rem;
+            }
+
+            .featured-image {
+                height: 300px;
+            }
+
+            .article-content {
+                padding: 1.5rem;
+            }
+
+            .article-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .article-content h3 {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .article-title {
+                font-size: 1.5rem;
+            }
+
+            .featured-image {
+                height: 200px;
+            }
+
+            main {
+                padding: 1.5rem 0;
+            }
+
+            .article-content {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">LA BELLE COFFEE</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Back Link -->
+            <a href="index.html" class="back-link">Voltar para Insights</a>
+
+            <!-- Article Header -->
+            <div class="article-header">
+                <p class="article-date">10 NOV 2025</p>
+                <h1 class="article-title">ARTE DA TORREFAÇÃO</h1>
+            </div>
+
+            <!-- Featured Image -->
+            <div class="featured-image">
+                <img src="https://media.licdn.com/dms/image/v2/D4D12AQEFgz7xj1maKA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1678708995634?e=2147483647&v=beta&t=45c9DxRxL-zglouxzkRasNtgvEHZ7ZBYwn6br2bnCg8" alt="Arte da Torrefação">
+            </div>
+
+            <!-- Article Content -->
+            <div class="article-content">
+                <h2>A Arte da Torrefação do Café</h2>
+                <p>A torrefação é um dos processos mais importantes na produção do café. É durante este processo que os grãos crus ganham cor, aroma e sabor característicos que conhecemos e apreciamos.</p>
+
+                <h3>O Que é Torrefação?</h3>
+                <p>Torrefação é o processo de aquecimento dos grãos de café cru a altas temperaturas (entre 160°C e 230°C) para desenvolver os sabores e aromas. Durante este processo, ocorrem reações químicas complexas que transformam os grãos verdes em grãos marrom-escuros.</p>
+
+                <h3>Estágios da Torrefação</h3>
+                <p>A torrefação passa por diversos estágios, cada um contribuindo para o perfil final do café:</p>
+                <ul>
+                    <li><strong>Secagem:</strong> Os grãos perdem umidade e ganham uma cor amarelada</li>
+                    <li><strong>Expansão:</strong> Os grãos começam a inchar e ganham volume</li>
+                    <li><strong>Primeiro Crack:</strong> Os grãos "estalam" pela primeira vez, marcando o início da torrefação real</li>
+                    <li><strong>Desenvolvimento:</strong> Os sabores se desenvolvem e o café ganha sua cor final</li>
+                    <li><strong>Segundo Crack:</strong> Um segundo estalo indica uma torrefação mais escura</li>
+                </ul>
+
+                <h3>Níveis de Torrefação</h3>
+                <p>Existem diferentes níveis de torrefação, cada um produzindo um perfil de sabor único:</p>
+                <ul>
+                    <li><strong>Torrefação Clara:</strong> Sabores mais ácidos e frutados, com mais características do grão original</li>
+                    <li><strong>Torrefação Média:</strong> Equilíbrio entre acidez e corpo, com notas de chocolate</li>
+                    <li><strong>Torrefação Escura:</strong> Sabores mais intensos e encorpados, com notas de chocolate amargo e fumaça</li>
+                </ul>
+
+                <h3>Impacto na Qualidade</h3>
+                <p>A qualidade da torrefação é crucial para o resultado final do café. Uma torrefação bem executada realça os melhores atributos do grão, enquanto uma torrefação inadequada pode resultar em um café com sabor desagradável ou queimado.</p>
+
+                <h3>Torrefação Artesanal vs. Industrial</h3>
+                <p>Na La Belle Coffee, praticamos a torrefação artesanal, onde cada lote é cuidadosamente monitorado e controlado por especialistas. Isso nos permite garantir a qualidade superior de cada xícara de café que servimos aos nossos clientes.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation">
+                <a href="index.html" class="back-button">Voltar para Insights</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 La Belle Coffee. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

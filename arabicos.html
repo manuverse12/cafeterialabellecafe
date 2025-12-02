@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Origem dos Grãos Arábicos - La Belle Coffee</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #F5F1E8;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* Header */
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: Georgia, serif;
+            color:  #6B4E4E;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo:hover {
+            opacity: 0.8;
+        }
+
+        /* Main Content */
+        main {
+            padding: 3rem 0;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #8b6f47;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: opacity 0.3s ease;
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        .back-link::before {
+            content: "←";
+            font-size: 1.2rem;
+        }
+
+        .article-header {
+            margin-bottom: 2rem;
+        }
+
+        .article-date {
+            font-size: 0.85rem;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .article-title {
+            font-size: 3rem;
+            font-family: Georgia, serif;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            background-color: #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 3rem;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .article-content {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+        }
+
+        .article-content h2 {
+            font-size: 2rem;
+            font-family: Georgia, serif;
+            color: #333;
+            margin: 2rem 0 1rem 0;
+            font-weight: bold;
+        }
+
+        .article-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-family: Georgia, serif;
+            color: #333;
+            margin: 1.5rem 0 0.75rem 0;
+            font-weight: bold;
+        }
+
+        .article-content p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .article-content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        .article-content strong {
+            color: #333;
+        }
+
+        .navigation {
+            border-top: 1px solid #e0e0e0;
+            padding-top: 2rem;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #fff;
+            color: #333;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .back-button:hover {
+            background-color: #f5f5f5;
+            border-color: #999;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #6B4E4E;
+            border-top: 1px solid #e0e0e0;
+            padding: 2rem 0;
+            margin-top: 4rem;
+            text-align: center;
+            color: white;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .article-title {
+                font-size: 2rem;
+            }
+
+            .featured-image {
+                height: 300px;
+            }
+
+            .article-content {
+                padding: 1.5rem;
+            }
+
+            .article-content h2 {
+                font-size: 1.5rem;
+            }
+
+            .article-content h3 {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .article-title {
+                font-size: 1.5rem;
+            }
+
+            .featured-image {
+                height: 200px;
+            }
+
+            main {
+                padding: 1.5rem 0;
+            }
+
+            .article-content {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">LA BELLE COFFEE</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Back Link -->
+            <a href="index.html" class="back-link">Voltar para Insights</a>
+
+            <!-- Article Header -->
+            <div class="article-header">
+                <p class="article-date">15 NOV 2025</p>
+                <h1 class="article-title">A ORIGEM DOS GRÃOS ARÁBICOS</h1>
+            </div>
+
+            <!-- Featured Image -->
+            <div class="featured-image">
+                <img src="https://cafefazendapessegueiro.com.br/wp-content/uploads/2022/06/cafearabica.jpg" alt="A Origem dos Grãos Arábicos">
+            </div>
+
+            <!-- Article Content -->
+            <div class="article-content">
+                <h2>A História dos Grãos Arábicos</h2>
+                <p>Os grãos arábicos são considerados os mais nobres e apreciados do mundo do café. Originários das terras altas da Etiópia, esses grãos conquistaram o paladar de milhões de pessoas ao redor do globo.</p>
+
+                <h3>Origem e História</h3>
+                <p>A história do café arábico começa na Etiópia, onde acredita-se que a planta de café foi descoberta por volta do século IX. Segundo a lenda, um pastor etíope notou que suas cabras ficavam mais animadas após comer os frutos de uma planta desconhecida. Intrigado, ele provou os frutos e experimentou uma sensação de energia e bem-estar.</p>
+                <p>De lá, o café se espalhou para o Iêmen, onde foi cultivado em larga escala. Os iemenitas foram os primeiros a torrar e moer os grãos, criando a bebida que conhecemos hoje. Posteriormente, o café arábico foi levado para outras regiões, incluindo a América Latina, Ásia e África.</p>
+
+                <h3>Características Principais</h3>
+                <p>Os grãos arábicos possuem características únicas que os diferenciam de outras variedades:</p>
+                <ul>
+                    <li><strong>Sabor Complexo:</strong> Apresentam notas de frutas, flores e chocolate, com acidez equilibrada</li>
+                    <li><strong>Aroma Agradável:</strong> Possuem um aroma doce e aromático muito apreciado</li>
+                    <li><strong>Teor de Cafeína Menor:</strong> Contêm cerca de 1,2-1,5% de cafeína, menos que outras variedades</li>
+                    <li><strong>Formato Alongado:</strong> Os grãos têm uma forma característica alongada com um sulco em forma de S</li>
+                </ul>
+
+                <h3>Regiões de Cultivo</h3>
+                <p>Hoje em dia, os grãos arábicos são cultivados em diversas regiões do mundo, cada uma contribuindo com características únicas:</p>
+                <ul>
+                    <li><strong>Etiópia:</strong> Terra natal, com sabores frutados e florais</li>
+                    <li><strong>Brasil:</strong> Maior produtor mundial, com notas de chocolate e nozes</li>
+                    <li><strong>Colômbia:</strong> Café equilibrado com acidez agradável</li>
+                    <li><strong>Quênia:</strong> Sabores intensos com notas de frutas vermelhas</li>
+                    <li><strong>Vietnã:</strong> Café robusto com corpo encorpado</li>
+                </ul>
+
+                <h3>Por Que Escolher Arábicos?</h3>
+                <p>Os grãos arábicos são a escolha preferida de especialistas em café por sua qualidade superior, complexidade de sabor e aroma incomparável. Se você busca uma experiência de café verdadeiramente excepcional, os grãos arábicos são a opção ideal.</p>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation">
+                <a href="index.html" class="back-button">Voltar para Insights</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 La Belle Coffee. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
